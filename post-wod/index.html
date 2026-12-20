@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Post WOD</title>
-<meta name="theme-color" content="#141516">
+<meta name="theme-color" content="#ffffff">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -14,8 +14,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#f4f4f4,#0d0d0d);--card:light-dark(#fff,#1a1a1a);--ink:light-dark(#111,#f2f2f2);--mute:light-dark(#5e5e5e,#a6a6a6);--line:light-dark(#dedede,#2e2e2e);--acc:var(--ink);--acc2:var(--ink);--soft:light-dark(#ededed,#262626);--hl:light-dark(#111,#fff);--body:light-dark(#b4b4b4,#5c5c5c);--far:light-dark(#dadada,#363636);--eq:light-dark(#8a8a8a,#7a7a7a);--plate:light-dark(#eeeeee,#262626);--sil:light-dark(#e3e3e3,#2d2d2d);--c1:light-dark(#c4c4c4,#555);--c2:light-dark(#6e6e6e,#a8a8a8);--c3:light-dark(#111,#fff);--hd:#0d0d0d;--hdink:#f2f2f2}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:light-dark(#f4f4f4,#0d0d0d);--card:light-dark(#fff,#1a1a1a);--ink:light-dark(#111,#f2f2f2);--mute:light-dark(#5e5e5e,#a6a6a6);--line:light-dark(#dedede,#2e2e2e);--acc:var(--ink);--acc2:var(--ink);--soft:light-dark(#ededed,#262626);--hl:light-dark(#111,#fff);--body:light-dark(#b4b4b4,#5c5c5c);--far:light-dark(#dadada,#363636);--eq:light-dark(#8a8a8a,#7a7a7a);--plate:light-dark(#eeeeee,#262626);--sil:light-dark(#e3e3e3,#2d2d2d);--c1:light-dark(#c4c4c4,#555);--c2:light-dark(#6e6e6e,#a8a8a8);--c3:light-dark(#111,#fff);--hd:#fff;--hdink:#111}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip;padding-bottom:150px}
 h1,h2,h3,.cond{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:700;line-height:1.05;margin:0}
@@ -26,23 +26,23 @@ button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid
 </head>
 <body>
 <style>
-header{border-bottom:1px solid #2e2e2e;background:var(--hd);color:var(--hdink);padding:calc(18px + env(safe-area-inset-top)) 16px 14px}
+header{border-bottom:1px solid #e2e2e2;background:var(--hd);color:var(--hdink);padding:calc(18px + env(safe-area-inset-top)) 16px 14px}
 header .in{max-width:760px;margin:auto}
 .top{display:flex;align-items:end;justify-content:space-between;gap:12px;flex-wrap:wrap}
 header h1{font-size:44px;letter-spacing:-.5px}
-header h1{color:#8c8c8c}header h1 b{color:#fff}
-header p{margin:4px 0 0;color:#b9bdc0;font-size:15px}
+header h1{color:#a0a0a0}header h1 b{color:#111}
+header p{margin:4px 0 0;color:#666;font-size:15px}
 .weeks{display:flex;gap:6px}
-.weeks button{width:48px;height:48px;border-radius:10px;border:2px solid #3a3e42;background:transparent;font:700 22px "Barlow Condensed",sans-serif;color:#f1f0eb}
-.weeks button[aria-pressed=true]{background:#fff;border-color:#fff;color:#111}
+.weeks button{width:48px;height:48px;border-radius:10px;border:2px solid #d6d6d6;background:transparent;font:700 22px "Barlow Condensed",sans-serif;color:#111}
+.weeks button[aria-pressed=true]{background:#111;border-color:#111;color:#fff}
 .days{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:14px}
-.days button{min-height:54px;border-radius:10px;border:0;background:#24272a;color:#f1f0eb;padding:6px 4px;line-height:1.1}
+.days button{min-height:54px;border-radius:10px;border:1px solid #e2e2e2;background:#f4f4f4;color:#111;padding:6px 4px;line-height:1.1}
 .days button b{display:block;font:700 20px "Barlow Condensed",sans-serif}
-.days button span{font-size:13px;color:#b9bdc0}
-.days button[aria-pressed=true]{background:#f1f0eb;color:#141516}
-.days button[aria-pressed=true] span{color:#5a5f63}
-.weekhint{font-size:13px;color:#9da2a5;margin-top:8px}
-.weekhint button{background:none;border:0;color:#fff;text-decoration:underline;padding:0;font-size:13px;min-height:auto}
+.days button span{font-size:13px;color:#777}
+.days button[aria-pressed=true]{background:#111;border-color:#111;color:#fff}
+.days button[aria-pressed=true] span{color:#cfcfcf}
+.weekhint{font-size:13px;color:#666;margin-top:8px}
+.weekhint button{background:none;border:0;color:#111;text-decoration:underline;padding:0;font-size:13px;min-height:auto}
 </style>
 <header><div class="in">
 <div class="top"><div><h1>Post <b>WOD</b></h1><p id="sub">Fuerza después de la clase</p></div>
@@ -76,30 +76,30 @@ main{max-width:760px;margin:auto;padding:16px}
 details{margin-top:8px;font-size:15px}
 summary{cursor:pointer;color:var(--ink);font-weight:600;min-height:32px}
 details p{margin:4px 0 0;color:var(--mute)}
-.fin{border:1px solid #2d3033;background:var(--hd);color:var(--hdink);border-radius:14px;padding:16px;display:grid;grid-template-columns:118px minmax(0,1fr);gap:12px;margin-top:22px}
+.fin{border:2px solid #111;background:var(--hd);color:var(--hdink);border-radius:14px;padding:16px;display:grid;grid-template-columns:118px minmax(0,1fr);gap:12px;margin-top:22px}
 .fin .pose{width:118px;height:92px}
 .fin h3{font-size:24px}
-.fin p{margin:4px 0 10px;color:#c5c9cb}
-.go{background:#fff;color:#111;border:0;border-radius:10px;min-height:48px;padding:0 18px;font:700 20px "Barlow Condensed",sans-serif}
+.fin p{margin:4px 0 10px;color:#555}
+.go{background:#111;color:#fff;border:0;border-radius:10px;min-height:48px;padding:0 18px;font:700 20px "Barlow Condensed",sans-serif}
 .note{font-size:13px;color:var(--mute);margin-top:12px}
 .vrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
 .vbtn{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--ink);background:transparent;color:var(--ink);font:600 14px Barlow,sans-serif;text-decoration:none}
-.fin .vbtn{border-color:#fff;color:#fff}
+.fin .vbtn{border-color:#111;color:#111}
 .vid:empty{display:none}
 .vid{margin-top:10px}
 .vframe{position:relative;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#000}
 .vframe iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .ytl{display:inline-block;margin-top:6px;font-size:13px;color:var(--mute)}
-.fin .ytl{color:#bbb}
+.fin .ytl{color:#666}
 .card .vid{grid-column:1/-1}
 .took{font-size:13px;color:var(--mute);margin:6px 0 0}
 .clock{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:8px}
 .clock span{display:block;font-size:13px;color:var(--mute)}
 .clock b{font:700 34px/1 "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums}
 .clock button{min-height:48px;border-radius:10px;border:0;background:var(--ink);color:var(--bg);padding:0 18px;font:700 19px "Barlow Condensed",sans-serif}
-.clock.run{position:sticky;top:0;z-index:4;background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.clock.run span{color:var(--bg);opacity:.7}
-.clock.run button{background:var(--bg);color:var(--ink)}
+.clock.run{position:sticky;top:0;z-index:4;background:#fff;color:#111;border:2px solid #111;box-shadow:0 4px 14px #0001}
+.clock.run span{color:#666}
+.clock.run button{background:#111;color:#fff}
 .donebox .dur{display:block;font-size:15px;color:var(--mute)}
 .drow{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
 .drow:last-child{border:0}
@@ -116,9 +116,9 @@ details p{margin:4px 0 0;color:var(--mute)}
 .donebox.on b{font:700 22px "Barlow Condensed",sans-serif}
 .donebox.on button{background:none;border:1px solid var(--line);color:var(--mute);font:500 15px Barlow,sans-serif}
 .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:8px 0 12px}
-.stats div{background:var(--hd);color:var(--hdink);border-radius:14px;padding:12px}
-.stats b{display:block;font:700 34px/1 "Barlow Condensed",sans-serif;color:#fff}
-.stats span{font-size:13px;color:#c5c9cb}
+.stats div{background:#fff;border:2px solid #111;color:#111;border-radius:14px;padding:12px}
+.stats b{display:block;font:700 34px/1 "Barlow Condensed",sans-serif;color:#111}
+.stats span{font-size:13px;color:#666}
 .pbox{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:10px}
 .pbox h3{font-size:22px;margin-bottom:8px}
 .cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;text-align:center}
@@ -200,15 +200,15 @@ nav{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px
 nav{padding-bottom:env(safe-area-inset-bottom)}
 nav button{min-height:58px;border:0;background:none;font-weight:600;color:var(--mute);font-size:16px}
 nav button[aria-pressed=true]{color:var(--acc2);box-shadow:inset 0 3px 0 var(--acc)}
-#timer{position:fixed;left:8px;right:8px;bottom:66px;max-width:560px;margin:auto;background:var(--hd);color:var(--hdink);border-radius:16px;padding:12px 14px;z-index:6;box-shadow:0 8px 30px #0006}
+#timer{position:fixed;left:8px;right:8px;bottom:66px;max-width:560px;margin:auto;background:#fff;color:#111;border:2px solid #111;border-radius:16px;padding:12px 14px;z-index:6;box-shadow:0 8px 30px #0003}
 #timer .row{display:flex;align-items:center;justify-content:space-between;gap:10px}
-#tlab{font-size:15px;color:#c5c9cb}
+#tlab{font-size:15px;color:#555}
 #tnum{font:700 56px/1 "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums}
-#tnum.work{color:#fff}
+#tnum.work{color:#111;text-decoration:underline}
 #timer .btns{display:flex;gap:6px;margin-top:8px}
-#timer .btns button{flex:1;min-height:44px;border-radius:10px;border:1px solid #3a3e42;background:#24272a;color:#f1f0eb;font-weight:600}
-#tbar{height:5px;background:#2c2f32;border-radius:3px;margin-top:8px;overflow:hidden}
-#tbar i{display:block;height:100%;background:#fff;width:0}
+#timer .btns button{flex:1;min-height:44px;border-radius:10px;border:1px solid #d6d6d6;background:#f4f4f4;color:#111;font-weight:600}
+#tbar{height:5px;background:#e6e6e6;border-radius:3px;margin-top:8px;overflow:hidden}
+#tbar i{display:block;height:100%;background:#111;width:0}
 </style>
 <div id="timer" hidden>
 <div class="row"><div><div id="tlab"></div><div id="tnum">0:00</div></div><div id="tround" class="cond" style="font-size:22px;text-align:right"></div></div>
@@ -491,7 +491,7 @@ function renderHead(){
   const days=PG[S.w];
   $('days').innerHTML=days.map((d,i)=>`<button data-d="${i}" aria-pressed="${i===S.d}"><b>Día ${i+1}</b><span>${doneOn(S.w,i)?'Hecho ✓':d[0]}</span></button>`).join('');
   const a=autoW();
-  $('whint').innerHTML=(S.w===a?`Esta semana te toca la <b style="color:#f1f0eb">${a}</b>: `:`Esta semana te toca la ${a}; estás mirando la ${S.w}: `)+WNAME[S.w].toLowerCase()+'.'+(S.w===a?'':` <button id="fix">Que esta semana sea la ${S.w}</button>`);
+  $('whint').innerHTML=(S.w===a?`Esta semana te toca la <b style="color:#111">${a}</b>: `:`Esta semana te toca la ${a}; estás mirando la ${S.w}: `)+WNAME[S.w].toLowerCase()+'.'+(S.w===a?'':` <button id="fix">Que esta semana sea la ${S.w}</button>`);
   $('sub').textContent=`Semana ${S.w} · Día ${S.d+1}: ${days[S.d][0].toLowerCase()}`;
 }
 function card(it,ii){
