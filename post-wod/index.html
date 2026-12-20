@@ -421,7 +421,7 @@ const VID={sqb:'fnTAsFzVcr4',sqbp:'fnTAsFzVcr4',sqf:'1oaZt2qgEe8',gob:'x4hJCELRI
 const QV={pp:'push press técnica',neg:'dominadas negativas técnica',plank:'plancha abdominal técnica correcta',splank:'plancha lateral técnica correcta',twist:'russian twist con balón medicinal',crunch:'crunch arrodillado con banda elástica',carry:'sandbag bear hug carry',slam:'slam ball técnica',bike:'assault bike técnica'};
 const ytSearch=k=>'https://www.youtube.com/results?search_query='+encodeURIComponent(QV[k]||('cómo hacer '+EX[k][0]+' técnica'));
 function vidBtn(k,slot){return VID[k]?`<button class="vbtn" data-vid="${k}" data-slot="${slot}">Ver video</button>`:`<a class="vbtn" href="${ytSearch(k)}" target="_blank" rel="noopener">Buscar video en YouTube</a>`}
-function vidHTML(k){const id=VID[k];return`<div class="vframe"><iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&mute=1&loop=1&playlist=${id}&playsinline=1&rel=0&modestbranding=1" title="Video: ${EX[k][0]}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div><a class="ytl" href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener">Abrir en YouTube</a>`}
+function vidHTML(k){const id=VID[k];return`<div class="vframe"><iframe src="https://www.youtube.com/embed/${id}?autoplay=1&mute=1&loop=1&playlist=${id}&playsinline=1&rel=0&modestbranding=1" title="Video: ${EX[k][0]}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div><a class="ytl" href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener">Abrir en YouTube</a>`}
 
 // ---------- Estado ----------
 const $=i=>document.getElementById(i);
