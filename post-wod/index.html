@@ -267,6 +267,7 @@ crunch:['Abdominal con banda de rodillas','crunch','none',['abdomen'],'De rodill
 pallof:['Antirrotación con banda (Pallof)','pallof','none',['oblicuos','abdomen'],'De costado a la banda, llevá las manos al frente y aguantá 2 segundos sin dejar que te gire.'],
 carry:['Caminata con bolsa de arena','carry','bag',['abdomen','trapecio','gluteos'],'Bolsa abrazada contra el pecho. Caminá erguido, con pasos cortos.'],
 slam:['Golpes con pelota','slam','ball',['abdomen','dorsales','hombros'],'Pelota arriba de la cabeza: estirate y estrellala contra el piso con todo. Agarrala y repetí.'],
+thr:['Thrusters con mancuernas','thr','db',['cuadriceps','gluteos','hombros'],'Mancuernas apoyadas en los hombros. Bajá a sentadilla y, al subir, aprovechá el impulso para empujarlas arriba de la cabeza en un solo movimiento.'],
 bike:['Bici','bike','none',['cuadriceps','gluteos'],'']
 };
 
@@ -275,23 +276,23 @@ bike:['Bici','bike','none',['cuadriceps','gluteos'],'']
 const FIN={
 bike1:['bike','6 rondas: 20 s fuerte y 40 s suave.',[20,40,6]],
 bike2:['bike','6 rondas: 30 s fuerte y 30 s suave.',[30,30,6]],
-slam:['slam','Cada minuto, 10 golpes con la pelota de 9 kg. Seis minutos.',[60,0,6]],
+thr:['thr','Cada minuto, 10 thrusters con mancuernas de 12,5 kg por mano. Seis minutos.',[60,0,6]],
 carry:['carry','4 tramos de unos 30 m con la bolsa de 50 kg y 45 s de pausa.',[30,45,4]]};
 const WNAME={A:'Fuerza y volumen · 6-8 repeticiones',B:'Volumen · 10-12 repeticiones',C:'Fuerza · 4-5 repeticiones'};
 const PG={
 A:[
 ['Piernas','Cuádriceps y glúteos',[['P','sqb',4,'6-8','','80 kg',150],['A1','bulg',3,'8-10',' por pierna','12 kg por mano*',20],['A2','rdl',3,'8-10','','60 kg*',75],['B1','plank',3,'40',' s','',20],['B2','calf',3,'12-15','','20 kg por mano*',60]],'bike1'],
-['Torso','Pecho y espalda',[['P','bench',4,'6-8','','60 kg',150],['A1','row',3,'8-10','','45 kg*',20],['A2','incdb',3,'8-10','','18 kg por mano*',75],['B1','curl',3,'10-12','','22,5 kg*',20],['B2','hang',3,'10-12','','',60]],'slam'],
+['Torso','Pecho y espalda',[['P','bench',4,'6-8','','60 kg',150],['A1','row',3,'8-10','','45 kg*',20],['A2','incdb',3,'8-10','','18 kg por mano*',75],['B1','curl',3,'10-12','','22,5 kg*',20],['B2','hang',3,'10-12','','',60]],'thr'],
 ['Piernas','Cadena posterior',[['P','ht',4,'6-8','','90 kg*',150],['A1','sqf',3,'6-8','','62,5 kg',20],['A2','rdldb',3,'10-12','','20 kg por mano*',75],['B1','twist',3,'20','','Pelota de 6 kg',20],['B2','calf',3,'12-15','','20 kg por mano*',60]],'carry'],
 ['Torso','Hombros y brazos',[['P','ohp',4,'6-8','','37,5 kg*',150],['A1','pull',4,'5-8','','Peso corporal o banda',20],['A2','lat',3,'12-15','','8 kg por mano*',60],['B1','tri',3,'12-15','','Banda media',20],['B2','hollow',3,'30',' s','',60]],'bike2']],
 B:[
 ['Piernas','Cuádriceps y glúteos',[['P','sqf',4,'10-12','','50 kg',120],['A1','step',3,'10-12',' por pierna','12 kg por mano*',20],['A2','rdldb',3,'12-15','','20 kg por mano*',75],['B1','splank',3,'30',' s por lado','',20],['B2','calf',3,'12-15','','20 kg por mano*',60]],'bike1'],
-['Torso','Pecho y espalda',[['P','inc',4,'10-12','','40 kg*',120],['A1','rowdb',3,'10-12',' por brazo','22 kg*',20],['A2','benchdb',3,'12-15','','18 kg por mano*',75],['B1','ham',3,'12-15','','10 kg por mano*',20],['B2','crunch',3,'15-20','','Banda media',60]],'slam'],
+['Torso','Pecho y espalda',[['P','inc',4,'10-12','','40 kg*',120],['A1','rowdb',3,'10-12',' por brazo','22 kg*',20],['A2','benchdb',3,'12-15','','18 kg por mano*',75],['B1','ham',3,'12-15','','10 kg por mano*',20],['B2','crunch',3,'15-20','','Banda media',60]],'thr'],
 ['Piernas','Cadena posterior',[['P','ht',4,'10-12','','90 kg*',120],['A1','rdl',3,'10-12','','60 kg*',20],['A2','gob',3,'12-15','','24 kg*',75],['B1','pallof',3,'12',' por lado','Banda media',20],['B2','calf',3,'12-15','','20 kg por mano*',60]],'carry'],
 ['Torso','Hombros y brazos',[['P','ohpdb',4,'10-12','','14 kg por mano*',120],['A1','chin',4,'6-10','','Peso corporal o banda',20],['A2','face',3,'15-20','','Banda liviana',60],['B1','benchc',3,'10-12','','45 kg',20],['B2','hollow',3,'30',' s','',60]],'bike2']],
 C:[
 ['Piernas','Cuádriceps y glúteos',[['P','sqbp',5,'4-5','','75 kg',150],['A1','zanc',3,'8-10',' por pierna','14 kg por mano*',20],['A2','rdl1',3,'8-10',' por pierna','16 kg*',75],['B1','roll',3,'6-10','','Discos de 10 kg',20],['B2','calf',3,'12-15','','20 kg por mano*',60]],'bike1'],
-['Torso','Pecho y espalda',[['P','bench',5,'4-5','','65 kg',150],['A1','row',4,'6-8','','50 kg*',20],['A2','fly',3,'10-12','','10 kg por mano*',75],['B1','curl',3,'8-10','','25 kg*',20],['B2','hang',3,'10-12','','',60]],'slam'],
+['Torso','Pecho y espalda',[['P','bench',5,'4-5','','65 kg',150],['A1','row',4,'6-8','','50 kg*',20],['A2','fly',3,'10-12','','10 kg por mano*',75],['B1','curl',3,'8-10','','25 kg*',20],['B2','hang',3,'10-12','','',60]],'thr'],
 ['Piernas','Cadena posterior',[['P','ht',5,'4-5','','100 kg*',150],['A1','sqf',3,'6-8','','62,5 kg',20],['A2','zancb',3,'20',' pasos','Bolsa de 25 kg',75],['B1','twist',3,'20','','Pelota de 6 kg',20],['B2','calf',3,'12-15','','20 kg por mano*',60]],'carry'],
 ['Torso','Hombros y brazos',[['P','pp',5,'4-5','','47,5 kg*',150],['A1','neg',4,'4-5','','Peso corporal',20],['A2','rowdb',3,'8-10',' por brazo','24 kg*',75],['B1','lat',3,'12-15','','8 kg por mano*',20],['B2','hollow',3,'30',' s','',60]],'bike2']]};
 
@@ -331,6 +332,7 @@ pallof:{th:-90,sh:-90,to:90,ua:-5,fa:0,eq:[['band','hand',0,0,26,0]]},
 face:{th:-90,sh:-90,to:90,ua:175,fa:40,eq:[['band','hand',0,0,44,-2]]},
 tri:{th:-90,sh:-90,to:90,ua:-95,fa:-75,eq:[['band','hand',0,0,22,50]]},
 slam:{th:-90,sh:-90,to:90,ua:100,fa:95,eq:[['L','hand',0,6,7]]},
+thr:{th:-90,sh:-90,to:90,ua:92,fa:90,eq:[['L','hand',0,0]]},
 bike:{th:-25,sh:-115,th2:-65,sh2:-95,to:72,ua:-20,fa:-15,eq:[['post','hip',0,-4],['ring','hand',6,-24,13],['post','hand',3,-3]]}
 };
 const R=Math.PI/180,mv=(p,L,a)=>[p[0]+L*Math.cos(a*R),p[1]+L*Math.sin(a*R)];
@@ -418,7 +420,7 @@ ${F('gemelos',both(s=>`<ellipse cx="${8.3*s}" cy="83" rx="3.4" ry="6" fill="FILL
 }
 
 const VID={sqb:'fnTAsFzVcr4',sqbp:'fnTAsFzVcr4',sqf:'1oaZt2qgEe8',gob:'x4hJCELRIdQ',bulg:'vFC4azOUdW8',zanc:'wF96HPOuf7E',zancb:'y8zPm7gJR_E',step:'WJM6OKRxqq4',rdl:'ueg9QHdnGbo',rdldb:'9j_L1KgpK8Y',rdl1:'EERrhuuOtnE',ht:'2DVaazHpotc',calf:'1BL4681pIz4',bench:'bCqiGmP3k1g',benchdb:'WUwCQ40btMQ',benchc:'lTZkcejjFl0',inc:'HzRAOqSvYBQ',incdb:'8HON2OBEvg0',fly:'fHmiVMFfKkE',row:'E68GAibALV8',rowdb:'J6XIbAAsfi8',curl:'no-dXip-rJM',ham:'iSVFGPGCKYE',ohp:'5T8uTigxs2I',ohpdb:'dxIWNtJ9EM4',pull:'e4PtS-6SOSE',chin:'rfMaANCbzx8',lat:'V3LaKO8iZUE',tri:'3GBs8S0cZHI',face:'6KvMoO5Smj0',hang:'u-3ME-FkmVg',hollow:'Pu1OJjgtpco',roll:'lCHxLrkHd8g',pallof:'Sd70Pu62E30'};
-const QV={pp:'push press técnica',neg:'dominadas negativas técnica',plank:'plancha abdominal técnica correcta',splank:'plancha lateral técnica correcta',twist:'russian twist con balón medicinal',crunch:'crunch arrodillado con banda elástica',carry:'sandbag bear hug carry',slam:'slam ball técnica',bike:'assault bike técnica'};
+const QV={pp:'push press técnica',neg:'dominadas negativas técnica',plank:'plancha abdominal técnica correcta',splank:'plancha lateral técnica correcta',twist:'russian twist con balón medicinal',crunch:'crunch arrodillado con banda elástica',carry:'sandbag bear hug carry',slam:'slam ball técnica',thr:'thruster con mancuernas técnica',bike:'assault bike técnica'};
 const ytSearch=k=>'https://www.youtube.com/results?search_query='+encodeURIComponent(QV[k]||('cómo hacer '+EX[k][0]+' técnica'));
 function vidBtn(k,slot){return VID[k]?`<button class="vbtn" data-vid="${k}" data-slot="${slot}">Ver video</button>`:`<a class="vbtn" href="${ytSearch(k)}" target="_blank" rel="noopener">Buscar video en YouTube</a>`}
 function vidHTML(k){const id=VID[k];return`<div class="vframe"><iframe src="https://www.youtube.com/embed/${id}?autoplay=1&mute=1&loop=1&playlist=${id}&playsinline=1&rel=0&modestbranding=1" title="Video: ${EX[k][0]}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div><a class="ytl" href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener">Abrir en YouTube</a>`}
